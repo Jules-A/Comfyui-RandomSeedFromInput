@@ -1,0 +1,1 @@
+Takes an input, uses it just for the connection and ignores it then outputs a random 32bit int seed. For use with looping since the usual seed nodes don't recreate a seed.
